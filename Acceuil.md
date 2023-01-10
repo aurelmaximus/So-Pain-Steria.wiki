@@ -1,1 +1,1 @@
-Welcome So-Pain-Steria, la maison du bon pain !
+Welcome to So-Pain-Steria, la maison du bon pain !
